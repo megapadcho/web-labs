@@ -3,18 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Резюме</title>
+  <title>Резюме — Oleksandr Titov</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    #page-title {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+  </style>
 </head>
 <body>
 
   <header>
-    <h1>Олександр Тітов</h1>
-    <p>Студент: політологія (УЯ) та кібербезпека (НУ «Львівська політехніка»)</p>
+    <h1 id="page-title">Oleksandr Titov</h1>
+
+    <p style="font-style: italic;">Студент: політологія (УЯ) та кібербезпека (НУ «Львівська політехніка»)</p>
   </header>
 
-  <main>
+  <main class="container">
 
-    <section>
+    <section class="card">
       <h2>Особисті дані</h2>
       <ul>
         <li>Email: <a href="mailto:titovcontact@gmail.com">titovcontact@gmail.com</a></li>
@@ -24,7 +34,7 @@
       </ul>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Освіта</h2>
       <article>
         <h3>Політологія, бакалаврат, 2 курс</h3>
@@ -34,9 +44,8 @@
         співтворення студентських ініціатив, зокрема проєкту організації
         Front Akademicki.</p>
       </article>
-
       <article>
-        <h3>Друга освіта: Кібербезпека, 2 курс</h3>
+        <h3>Додаткова освіта: Кібербезпека, 2 курс</h3>
         <p>Національний університет «Львівська політехніка»</p>
         <p>вер. 2025 - наразі</p>
         <p>Дистанційна форма навчання. Розвиток технічних компетенцій,
@@ -45,18 +54,18 @@
       </article>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Досвід роботи</h2>
       <article>
         <h3>Консультант з обслуговування клієнтів у магазині електроніки</h3>
         <p>Компанія «Titan», Львів</p>
-        <p>лип. 2025 - вер. 2025</p>
+        <p>лип. 2025 — вер. 2025</p>
         <p>Активне обслуговування клієнтів відповідно до стандартів
         компанії. Дбання про належну експозицію товару в торговому залі.</p>
       </article>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Проєкти</h2>
       <article>
         <h3>FinCore Solutions</h3>
@@ -74,7 +83,7 @@
       </article>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Навички</h2>
       <ul>
         <li>Обслуговування клієнтів</li>
@@ -85,7 +94,7 @@
       </ul>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Мови</h2>
       <ul>
         <li>Українська: C1</li>
@@ -94,7 +103,7 @@
       </ul>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Хобі та інтереси</h2>
       <ul>
         <li>Розробка ігор (game development)</li>

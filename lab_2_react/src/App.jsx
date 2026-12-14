@@ -10,15 +10,15 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div>
+    <div className="min-h-screen bg-slate-100 text-slate-800">
       <Header />
-      <main>
+      <main className="mx-auto grid max-w-5xl gap-6 px-6 py-10 md:grid-cols-2">
         <PersonalInfo />
+        <Languages />
         <Education />
         <Experience />
         <Projects />
         <Skills />
-        <Languages />
         <Hobbies />
       </main>
       <Footer />

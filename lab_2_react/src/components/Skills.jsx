@@ -1,13 +1,24 @@
 function Skills() {
+  const skills = [
+    "Обслуговування клієнтів",
+    "Роздрібні продажі",
+    "Міжособистісна комунікація",
+    "Командна робота",
+    "Студентські ініціативи",
+  ];
+
   return (
-    <section>
-      <h2>Навички</h2>
-      <ul>
-        <li>Обслуговування клієнтів</li>
-        <li>Роздрібні продажі</li>
-        <li>Міжособистісна комунікація</li>
-        <li>Командна робота</li>
-        <li>Студентські ініціативи</li>
+    <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+      <h2 className="mb-4 text-2xl font-bold text-blue-700">Навички</h2>
+      <ul className="flex flex-wrap gap-2">
+        {skills.map((skill) => (
+          <li
+            key={skill}
+            className="rounded-full bg-blue-100 px-4 py-1 text-sm text-blue-800 transition hover:scale-105 hover:bg-blue-600 hover:text-white"
+          >
+            {skill}
+          </li>
+        ))}
       </ul>
     </section>
   );

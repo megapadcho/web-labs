@@ -1,11 +1,17 @@
 function Languages() {
   return (
-    <section>
-      <h2>Мови</h2>
-      <ul>
-        <li>Українська: C1</li>
-        <li>Польська: B1</li>
-        <li>Англійська: B2</li>
+    <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+      <h2 className="mb-4 text-2xl font-bold text-blue-700">Мови</h2>
+      <ul className="space-y-2">
+        <li className="flex justify-between border-b border-slate-100 pb-2">
+          <span>Українська</span><span className="font-semibold">C1</span>
+        </li>
+        <li className="flex justify-between border-b border-slate-100 pb-2">
+          <span>Польська</span><span className="font-semibold">B1</span>
+        </li>
+        <li className="flex justify-between">
+          <span>Англійська</span><span className="font-semibold">B2</span>
+        </li>
       </ul>
     </section>
   );
