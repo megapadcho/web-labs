@@ -1,6 +1,6 @@
 function Header({ theme, onToggleTheme }) {
   return (
-    <header className="relative bg-linear-to-r from-blue-700 to-indigo-600 px-6 py-14 text-center text-white shadow-lg">
+    <header className="relative bg-linear-to-r from-emerald-600 to-teal-600 px-6 py-14 text-center text-white shadow-lg">
       <button
         type="button"
         onClick={onToggleTheme}
